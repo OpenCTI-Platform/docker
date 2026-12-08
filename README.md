@@ -1,3 +1,8 @@
+> [!WARNING]
+> ## This repository is deprecated
+>
+> It is no longer maintained. Use [XTM Platform for Docker](https://github.com/FiligranHQ/xtm-docker) instead.
+
 # OpenCTI Docker deployment
 
 ## Documentation
